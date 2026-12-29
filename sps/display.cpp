@@ -1,6 +1,6 @@
 // ============================================================================
 // File        : display.cpp
-// Programmers : AFIQ BIN AHMAD FAIZUL (2601691), <Zara808 (25203660)>, <Name 3 (Matric)>, <Name 4 (Matric)>
+// Programmers : AFIQ BIN AHMAD FAIZUL (2601691), <Zara808 (25203660)>,<NUR IRFAN BIN JAINOL (26104736)>, <Name 4 (Matric)>
 // Purpose     : All screen output (menus, tables and reports).
 // ============================================================================
 #include "student.h"

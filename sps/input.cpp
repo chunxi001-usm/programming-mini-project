@@ -1,6 +1,6 @@
 // ============================================================================
 // File        : input.cpp
-// Programmers : AFIQ BIN AHMAD FAIZUL (2601691), <Zara808 (25203660)>, <Name 3 (Matric)>, <Name 4 (Matric)>
+// Programmers : AFIQ BIN AHMAD FAIZUL (2601691), <Zara808 (25203660)>,<NUR IRFAN BIN JAINOL (26104736)>, <Name 4 (Matric)>
 // Purpose     : All user input with validation, plus add/delete student.
 // ============================================================================
 #include "student.h"
