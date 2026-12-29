@@ -1,7 +1,7 @@
 // ============================================================================
 // File        : student.h
 // Project     : Student Academic Performance Management System
-// Programmers : AFIQ BIN AHMAD FAIZUL (2601691), <Name 2 (Matric)>, <Name 3 (Matric)>, <Name 4 (Matric)>
+// Programmers : AFIQ BIN AHMAD FAIZUL (2601691), <Zara808 (25203660)>, <Name 3 (Matric)>, <Name 4 (Matric)>
 // Purpose     : Shared data structures, constants and function prototypes
 //               used by all the .cpp files of the project.
 // ASSUMPTIONS : - Grades use the 4.00 scale (A=4.00 ... F=0.00), see GRADE_* tables.

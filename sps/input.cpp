@@ -1,6 +1,6 @@
 // ============================================================================
 // File        : input.cpp
-// Programmers : AFIQ BIN AHMAD FAIZUL (2601691), <Name 2 (Matric)>, <Name 3 (Matric)>, <Name 4 (Matric)>
+// Programmers : AFIQ BIN AHMAD FAIZUL (2601691), <Zara808 (25203660)>, <Name 3 (Matric)>, <Name 4 (Matric)>
 // Purpose     : All user input with validation, plus add/delete student.
 // ============================================================================
 #include "student.h"
@@ -10,7 +10,7 @@
 #include <stdexcept>
 using namespace std;
 
-// Programmers: <names>
+// Programmers: <Zara808>
 // Purpose: Read one line from the user. Exits cleanly if input is closed.
 static string readLine() {
     string line;
@@ -21,7 +21,7 @@ static string readLine() {
     return line;
 }
 
-// Programmers: <names>
+// Programmers: <Zara808>
 // Purpose: Ask for an integer between minVal and maxVal. Repeats until valid.
 int getValidInt(const string& prompt, int minVal, int maxVal) {
     while (true) {
@@ -42,7 +42,7 @@ int getValidInt(const string& prompt, int minVal, int maxVal) {
     }
 }
 
-// Programmers: <names>
+// Programmers: <Zara808>
 // Purpose: Ask for non-empty text that has no '|' or ',' (they are used in the
 //          data file). If allowSpaces is false, spaces are rejected too.
 string getValidText(const string& prompt, bool allowSpaces) {
@@ -61,7 +61,7 @@ string getValidText(const string& prompt, bool allowSpaces) {
     }
 }
 
-// Programmers: <names>
+// Programmers: <Zara808>
 // Purpose: Ask for a grade letter (A, A-, B+ ...) and return its grade point.
 double getValidGrade(const string& prompt) {
     while (true) {
@@ -74,7 +74,7 @@ double getValidGrade(const string& prompt) {
     }
 }
 
-// Programmers: <names>
+// Programmers: <Zara808>
 // Purpose: Ask a yes/no question. Returns true for y/Y, false for n/N.
 bool getYesNo(const string& prompt) {
     while (true) {
@@ -86,7 +86,7 @@ bool getYesNo(const string& prompt) {
     }
 }
 
-// Programmers: <names>
+// Programmers: <Zara808>
 // Purpose: Add a new student (matric, name and courses) to the list.
 void addStudent(vector<Student>& students) {
     Student s;
@@ -114,7 +114,7 @@ void addStudent(vector<Student>& students) {
     cout << "Student added. CGPA = " << fixed << setprecision(2) << s.cgpa << "\n";
 }
 
-// Programmers: <names>
+// Programmers: <Zara808>
 // Purpose: Delete a student chosen by matric number (after confirmation).
 void deleteStudent(vector<Student>& students) {
     cout << "\n--- Delete Student ---\n";

@@ -1,6 +1,6 @@
 // ============================================================================
 // File        : menu.cpp
-// Programmers : AFIQ BIN AHMAD FAIZUL (2601691), <Name 2 (Matric)>, <Name 3 (Matric)>, <Name 4 (Matric)>
+// Programmers : AFIQ BIN AHMAD FAIZUL (2601691), <Zara808 (25203660)>, <Name 3 (Matric)>, <Name 4 (Matric)>
 // Purpose     : Connects the menu choices to the correct functions.
 // ============================================================================
 #include "student.h"
