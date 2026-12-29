@@ -79,7 +79,7 @@ void displayStudentDetails(const Student& s) {
          << "  (" << getClassification(s.cgpa) << ")\n";
 }
 
-// Programmers: <names>
+// Programmers: <NUR IRFAN BIN JAINOL (26104736)>
 // Purpose: List every student whose CGPA equals the given value (handles ties).
 void displayStudentsWithCGPA(const vector<Student>& students, double cgpa) {
     for (size_t i = 0; i < students.size(); i++) {

@@ -42,7 +42,7 @@ int totalCredits(const vector<Course>& courses, size_t n) {
     return courses[n - 1].creditHours + totalCredits(courses, n - 1);
 }
 
-// Programmers: <names>
+// Programmers: <NUR IRFAN BIN JAINOL (26104736)>
 // Purpose: Calculate the CGPA of one student (0.0 if the student has no courses).
 double calculateCGPA(const Student& s) {
     int credits = totalCredits(s.courses, s.courses.size());
@@ -50,7 +50,7 @@ double calculateCGPA(const Student& s) {
     return totalQualityPoints(s.courses, s.courses.size()) / credits;
 }
 
-// Programmers: <names>
+// Programmers: <NUR IRFAN BIN JAINOL (26104736)>
 // Purpose: Recalculate and store the CGPA of every student.
 void updateAllCGPA(vector<Student>& students) {
     for (size_t i = 0; i < students.size(); i++)
@@ -93,7 +93,7 @@ double calculateMean(const vector<Student>& students) {
     return sum / students.size();
 }
 
-// Programmers: <names>
+// Programmers: <NUR IRFAN BIN JAINOL (26104736)>
 // Purpose: Sort students by CGPA from highest to lowest (bubble sort).
 void sortByCGPA(vector<Student>& students) {
     for (size_t pass = 0; pass + 1 < students.size(); pass++) {
@@ -107,7 +107,7 @@ void sortByCGPA(vector<Student>& students) {
     }
 }
 
-// Programmers: <names>
+// Programmers: <NUR IRFAN BIN JAINOL (26104736)>
 // Purpose: Search by matric number. Returns a POINTER to the student,
 //          or nullptr if not found.
 Student* searchByMatric(vector<Student>& students, const string& matric) {
@@ -116,7 +116,7 @@ Student* searchByMatric(vector<Student>& students, const string& matric) {
     return nullptr;
 }
 
-// Programmers: <names>
+// Programmers: <NUR IRFAN BIN JAINOL (26104736)>
 // Purpose: Map a CGPA to a performance class index (0..3).
 // >=3.67 Distinction, >=3.00 Good, >=2.00 Pass, otherwise At Risk.
 int getClassIndex(double cgpa) {
