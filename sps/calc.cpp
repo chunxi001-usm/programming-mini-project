@@ -1,6 +1,6 @@
 // ============================================================================
 // File        : calc.cpp
-// Programmers : <Name 1 (Matric)>, <Name 2 (Matric)>, <Name 3 (Matric)>, <Name 4 (Matric)>
+// Programmers : AFIQ BIN AHMAD FAIZUL (2601691), <Name 2 (Matric)>, <Name 3 (Matric)>, <Name 4 (Matric)>
 // Purpose     : All calculations: CGPA, best/worst student, mean, sorting, search.
 // ============================================================================
 #include "student.h"
@@ -57,32 +57,39 @@ void updateAllCGPA(vector<Student>& students) {
         students[i].cgpa = calculateCGPA(students[i]);
 }
 
-// Programmers: <names>
+// Programmers: AFIQ BIN AHMAD FAIZUL (26101691)
 // Purpose: Return the index of the student with the highest CGPA (-1 if empty).
 int findBestStudent(const vector<Student>& students) {
     if (students.empty()) return -1;
     int best = 0;
     for (size_t i = 1; i < students.size(); i++)
-        if (students[i].cgpa > students[best].cgpa) best = static_cast<int>(i);
-    return best;
+        if (students[i].cgpa > students[best].cgpa) 
+        best = static_cast<int>(i);
+    return best;//after the loop finishes the variable best will hold the index of the student with the highest CGPA, which is then returned. to displaybestworst void function will use this index to access the student in the vector and display their details.
 }
 
-// Programmers: <names>
+// Programmers: AFIQ BIN AHMAD FAIZUL (26101691)
 // Purpose: Return the index of the student with the lowest CGPA (-1 if empty).
 int findWorstStudent(const vector<Student>& students) {
     if (students.empty()) return -1;
     int worst = 0;
     for (size_t i = 1; i < students.size(); i++)
-        if (students[i].cgpa < students[worst].cgpa) worst = static_cast<int>(i);
+        if (students[i].cgpa < students[worst].cgpa) worst = static_cast<int>(i);//same as findBestStudent but for worst student using < instead of > for comparison
     return worst;
 }
 
 // Programmers: <names>
-// Purpose: Calculate the mean (average) CGPA of all students (0.0 if empty).
+// Purpose: Calculate the mean (average) CGPA of all students (0.0 if empty). passes to displaysumary function
 double calculateMean(const vector<Student>& students) {
-    if (students.empty()) return 0.0;
+    if (students.empty())
+    {
+        return 0.0;
+    }
     double sum = 0.0;
-    for (size_t i = 0; i < students.size(); i++) sum += students[i].cgpa;
+    for (size_t i = 0; i < students.size(); i++) 
+    {
+        sum += students[i].cgpa;
+    }
     return sum / students.size();
 }
 
@@ -111,7 +118,7 @@ Student* searchByMatric(vector<Student>& students, const string& matric) {
 
 // Programmers: <names>
 // Purpose: Map a CGPA to a performance class index (0..3).
-//          >=3.67 Distinction, >=3.00 Good, >=2.00 Pass, otherwise At Risk.
+// >=3.67 Distinction, >=3.00 Good, >=2.00 Pass, otherwise At Risk.
 int getClassIndex(double cgpa) {
     if (cgpa >= 3.67) return 0;
     if (cgpa >= 3.00) return 1;

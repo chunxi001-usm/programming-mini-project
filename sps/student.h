@@ -1,7 +1,7 @@
 // ============================================================================
 // File        : student.h
 // Project     : Student Academic Performance Management System
-// Programmers : <Name 1 (Matric)>, <Name 2 (Matric)>, <Name 3 (Matric)>, <Name 4 (Matric)>
+// Programmers : AFIQ BIN AHMAD FAIZUL (2601691), <Name 2 (Matric)>, <Name 3 (Matric)>, <Name 4 (Matric)>
 // Purpose     : Shared data structures, constants and function prototypes
 //               used by all the .cpp files of the project.
 // ASSUMPTIONS : - Grades use the 4.00 scale (A=4.00 ... F=0.00), see GRADE_* tables.
@@ -63,8 +63,8 @@ void        deleteStudent(std::vector<Student>& students);
 
 // ---------------------------- calc.cpp -------------------------------------
 double   letterToPoint(const std::string& letter, bool& ok);
-double   totalQualityPoints(const std::vector<Course>& courses, std::size_t n); // recursive
-int      totalCredits(const std::vector<Course>& courses, std::size_t n);       // recursive
+double   totalQualityPoints(const std::vector<Course>& courses, std::size_t n); 
+int      totalCredits(const std::vector<Course>& courses, std::size_t n);       
 double   calculateCGPA(const Student& s);
 void     updateAllCGPA(std::vector<Student>& students);
 int      findBestStudent(const std::vector<Student>& students);

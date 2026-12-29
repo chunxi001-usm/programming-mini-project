@@ -2,7 +2,7 @@
 // Project     : Student Academic Performance Management System
 // File        : main.cpp
 // Course      : EEE123 - Computer Programming for Engineers (Mini Project)
-// Programmers : <Name 1 (Matric)>, <Name 2 (Matric)>, <Name 3 (Matric)>, <Name 4 (Matric)>
+// Programmers : AFIQ BIN AHMAD FAIZUL (2601691), <Name 2 (Matric)>, <Name 3 (Matric)>, <Name 4 (Matric)>
 // Purpose     : Main program. Only CALLS functions, to show the full sequence:
 //               welcome -> load data -> calculate CGPA -> menu loop -> save.
 // ============================================================================

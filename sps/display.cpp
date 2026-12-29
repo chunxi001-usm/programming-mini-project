@@ -1,6 +1,6 @@
 // ============================================================================
 // File        : display.cpp
-// Programmers : <Name 1 (Matric)>, <Name 2 (Matric)>, <Name 3 (Matric)>, <Name 4 (Matric)>
+// Programmers : AFIQ BIN AHMAD FAIZUL (2601691), <Name 2 (Matric)>, <Name 3 (Matric)>, <Name 4 (Matric)>
 // Purpose     : All screen output (menus, tables and reports).
 // ============================================================================
 #include "student.h"
@@ -89,7 +89,7 @@ void displayStudentsWithCGPA(const vector<Student>& students, double cgpa) {
     }
 }
 
-// Programmers: <names>
+// Programmers: AFIQ BIN AHMAD FAIZUL (26101691)
 // Purpose: Display the best and worst student (all tied students are shown).
 void displayBestWorst(const vector<Student>& students) {
     cout << "\n--- Best and Worst Student ---\n";
@@ -101,13 +101,13 @@ void displayBestWorst(const vector<Student>& students) {
     }
     cout << fixed << setprecision(2);
     cout << "Best student(s)  - CGPA " << students[best].cgpa << ":\n";
-    displayStudentsWithCGPA(students, students[best].cgpa);
+    displayStudentsWithCGPA(students, students[best].cgpa);//
     cout << "Worst student(s) - CGPA " << students[worst].cgpa << ":\n";
     displayStudentsWithCGPA(students, students[worst].cgpa);
 }
 
-// Programmers: <names>
-// Purpose: Display class mean CGPA and the number of students per class.
+// Programmers: AFIQ BIN AHMAD FAIZUL (26101691)
+// Purpose: Display class mean CGPA and the number of students per class. for the 7th menu option
 void displaySummary(const vector<Student>& students) {
     cout << "\n--- Class Summary ---\n";
     if (students.empty()) {
