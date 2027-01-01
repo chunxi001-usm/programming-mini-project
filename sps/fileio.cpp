@@ -1,6 +1,6 @@
 // ============================================================================
 // File        : fileio.cpp
-// Programmers : AFIQ BIN AHMAD FAIZUL (2601691), <Zara808 (25203660)>,<NUR IRFAN BIN JAINOL (26104736)>, <Name 4 (Matric)>
+// Programmers : AFIQ BIN AHMAD FAIZUL (2601691), <Zara808 (25203660)>,<NUR IRFAN BIN JAINOL (26104736)>, <CHUNG CHUN XI (26103983)>
 // Purpose     : Reading the student data file and saving it back.
 // File format : matric|name|numCourses|code,credit,gradePoint|code,credit,gradePoint...
 // ============================================================================
@@ -11,7 +11,7 @@
 #include <sstream>
 using namespace std;
 
-// Programmers: <names>
+// Programmers: <CHUNG CHUN XI>
 // Purpose: Split a string into parts using the given delimiter character.
 vector<string> splitString(const string& text, char delimiter) {
     vector<string> parts;
@@ -23,7 +23,7 @@ vector<string> splitString(const string& text, char delimiter) {
     return parts;
 }
 
-// Programmers: <names>
+// Programmers: <CHUNG CHUN XI>
 // Purpose: Convert one line of the data file into a Student.
 //          Returns false if the line is malformed or has invalid values.
 bool parseStudentLine(const string& line, Student& s) {       //to give true or false for it valid
